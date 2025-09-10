@@ -1,0 +1,10 @@
+finding a good ocr model that is good at numbers and text.
+
+finding bills
+
+finding ways to enhance it such that ocr does a good job
+
+text extracted. Remove unnecessary stuff like address, hotelname,etc
+
+maybe give it to an LLM to fix the structure, find out what kind of structure
+
